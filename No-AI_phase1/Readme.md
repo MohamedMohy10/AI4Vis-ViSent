@@ -1,5 +1,10 @@
 # Phase I: Investigating Sentiment Classification Behavior
 
+ - Student A : Mohamed Mohyeldin Ibrahim (k12453151)
+ - Student B : Benjamin Kattnig (k11735642)
+
+--- 
+
 Our project investigates how DistilBERT handles negation and contrastive expressions when performing sentiment analysis.
 
 We used the pretrained DistilBERT sentiment classification model and the validation split of SST-2, containing 872 original movie-review sentences.
