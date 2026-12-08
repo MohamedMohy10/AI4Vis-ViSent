@@ -1,0 +1,9 @@
+error_group,marker_type,is_error,sentences,occurrences,mean_attribution,mean_attribution_toward_true,mean_absolute_attribution
+Both,Contrast,False,6,6,1.1633452,0.75764674,1.1633452
+Both,Contrast,True,6,6,0.55085516,-0.57608074,0.74559814
+Both,Negation,False,6,6,0.4604592,0.16933477,0.6679519
+Both,Negation,True,6,8,-0.7557713,0.19749126,0.87999296
+Contrast only,Contrast,False,6,6,0.66384065,0.7311668,0.7314295
+Contrast only,Contrast,True,6,6,0.94070953,-0.3404118,1.084185
+Negation only,Negation,False,6,8,0.16446468,0.5715579,0.6524104
+Negation only,Negation,True,6,7,0.1457341,-0.018240375,0.58753675

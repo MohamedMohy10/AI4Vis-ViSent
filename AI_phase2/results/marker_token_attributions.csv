@@ -1,0 +1,54 @@
+sst2_idx,sentence,error_group,is_error,true_label,marker_type,marker,attribution,attribution_toward_true
+20,"pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . ",Both,False,NEGATIVE,Negation,never,0.1204734,-0.1204734
+20,"pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . ",Both,False,NEGATIVE,Contrast,but,0.81570446,-0.81570446
+44,"the title not only describes its main characters , but the lazy people behind the camera as well . ",Both,False,NEGATIVE,Negation,not,1.3753779,-1.3753779
+44,"the title not only describes its main characters , but the lazy people behind the camera as well . ",Both,False,NEGATIVE,Contrast,but,0.28493074,-0.28493074
+60,"this is a story of two misfits who do n't stand a chance alone , but together they are magnificent . ",Both,False,POSITIVE,Negation,n't,0.14251812,0.14251812
+60,"this is a story of two misfits who do n't stand a chance alone , but together they are magnificent . ",Both,False,POSITIVE,Contrast,but,1.0078707,1.0078707
+90,"it 's a scattershot affair , but when it hits its mark it 's brilliant . ",Contrast only,False,POSITIVE,Contrast,but,1.5609992,1.5609992
+92,"you wo n't like roger , but you will quickly recognize him . ",Both,True,NEGATIVE,Negation,n't,0.4968869,-0.4968869
+92,"you wo n't like roger , but you will quickly recognize him . ",Both,True,NEGATIVE,Contrast,but,1.9627888,-1.9627888
+107,what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . ,Negation only,True,NEGATIVE,Negation,n't,1.4803467,-1.4803467
+108,"too often , the viewer is n't reacting to humor so much as they are wincing back in repugnance . ",Negation only,False,NEGATIVE,Negation,n't,-0.20137985,0.20137985
+135,"pumpkin means to be an outrageous dark satire on fraternity life , but its ambitions far exceed the abilities of writer adam larson broder and his co-director , tony r. abrams , in their feature debut . ",Contrast only,True,NEGATIVE,Contrast,but,1.0731857,-1.0731857
+184,"though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining . ",Both,True,NEGATIVE,Negation,neither,-0.553187,0.553187
+184,"though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining . ",Both,True,NEGATIVE,Negation,nor,-1.3426982,1.3426982
+184,"though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining . ",Both,True,NEGATIVE,Contrast,though,0.96937233,-0.96937233
+193,"morton uses her face and her body language to bring us morvern 's soul , even though the character is almost completely deadpan . ",Contrast only,False,POSITIVE,Contrast,though,1.2040639,1.2040639
+213,"this time mr. burns is trying something in the martin scorsese street-realist mode , but his self-regarding sentimentality trips him up again . ",Contrast only,True,NEGATIVE,Contrast,but,1.6284227,-1.6284227
+232,"it 's not that kung pow is n't funny some of the time -- it just is n't any funnier than bad martial arts movies are all by themselves , without all oedekerk 's impish augmentation . ",Negation only,False,NEGATIVE,Negation,not,-0.11162101,0.11162101
+232,"it 's not that kung pow is n't funny some of the time -- it just is n't any funnier than bad martial arts movies are all by themselves , without all oedekerk 's impish augmentation . ",Negation only,False,NEGATIVE,Negation,n't,-0.38943604,0.38943604
+232,"it 's not that kung pow is n't funny some of the time -- it just is n't any funnier than bad martial arts movies are all by themselves , without all oedekerk 's impish augmentation . ",Negation only,False,NEGATIVE,Negation,n't,-1.2493461,1.2493461
+248,"a full world has been presented onscreen , not some series of carefully structured plot points building to a pat resolution . ",Negation only,True,POSITIVE,Negation,not,0.7185192,0.7185192
+255,no one but a convict guilty of some truly heinous crime should have to sit through the master of disguise . ,Both,False,NEGATIVE,Negation,no,-0.622478,0.622478
+255,no one but a convict guilty of some truly heinous crime should have to sit through the master of disguise . ,Both,False,NEGATIVE,Contrast,but,0.1164601,-0.1164601
+282,"while there 's something intrinsically funny about sir anthony hopkins saying ` get in the car , bitch , ' this jerry bruckheimer production has little else to offer ",Contrast only,True,POSITIVE,Contrast,while,-0.38125437,-0.38125437
+358,( d ) oes n't bother being as cloying or preachy as equivalent evangelical christian movies -- maybe the filmmakers know that the likely audience will already be among the faithful . ,Negation only,True,POSITIVE,Negation,n't,-0.47166264,-0.47166264
+421,it 's one heck of a character study -- not of hearst or davies but of the unique relationship between them . ,Both,False,POSITIVE,Negation,not,1.3680066,1.3680066
+421,it 's one heck of a character study -- not of hearst or davies but of the unique relationship between them . ,Both,False,POSITIVE,Contrast,but,3.3331704,3.3331704
+422,"it moves quickly , adroitly , and without fuss ; it does n't give you time to reflect on the inanity -- and the cold war datedness -- of its premise . ",Negation only,False,POSITIVE,Negation,n't,1.2682419,1.2682419
+440,"this is wild surreal stuff , but brilliant and the camera just kind of sits there and lets you look at this and its like you 're going from one room to the next and none of them have any relation to the other . ",Both,True,POSITIVE,Negation,none,-1.236752,-1.236752
+440,"this is wild surreal stuff , but brilliant and the camera just kind of sits there and lets you look at this and its like you 're going from one room to the next and none of them have any relation to the other . ",Both,True,POSITIVE,Contrast,but,0.3729013,0.3729013
+466,"the inspirational screenplay by mike rich covers a lot of ground , perhaps too much , but ties things together , neatly , by the end . ",Contrast only,False,POSITIVE,Contrast,but,1.4199591,1.4199591
+494,"it showcases carvey 's talent for voices , but not nearly enough and not without taxing every drop of one 's patience to get to the good stuff . ",Both,True,NEGATIVE,Negation,not,-1.0901798,1.0901798
+494,"it showcases carvey 's talent for voices , but not nearly enough and not without taxing every drop of one 's patience to get to the good stuff . ",Both,True,NEGATIVE,Negation,not,-1.323872,1.323872
+494,"it showcases carvey 's talent for voices , but not nearly enough and not without taxing every drop of one 's patience to get to the good stuff . ",Both,True,NEGATIVE,Contrast,but,0.44864658,-0.44864658
+501,"harrison 's flowers puts its heart in the right place , but its brains are in no particular place at all . ",Both,True,POSITIVE,Negation,no,-0.855103,-0.855103
+501,"harrison 's flowers puts its heart in the right place , but its brains are in no particular place at all . ",Both,True,POSITIVE,Contrast,but,-0.58422905,-0.58422905
+546,"on the heels of the ring comes a similarly morose and humorless horror movie that , although flawed , is to be commended for its straight-ahead approach to creepiness . ",Contrast only,True,POSITIVE,Contrast,although,-0.049171716,-0.049171716
+552,here 's yet another studio horror franchise mucking up its storyline with glitches casual fans could correct in their sleep . ,Contrast only,False,NEGATIVE,Contrast,yet,-0.045808583,0.045808583
+556,but it 's too long and too convoluted and it ends in a muddle . ,Contrast only,False,NEGATIVE,Contrast,but,-0.15695782,0.15695782
+558,"although german cooking does not come readily to mind when considering the world 's best cuisine , mostly martha could make deutchland a popular destination for hungry tourists . ",Both,False,POSITIVE,Negation,not,0.37885714,0.37885714
+558,"although german cooking does not come readily to mind when considering the world 's best cuisine , mostly martha could make deutchland a popular destination for hungry tourists . ",Both,False,POSITIVE,Contrast,although,1.4219348,1.4219348
+646,"the longer the movie goes , the worse it gets , but it 's actually pretty good in the first few minutes . ",Contrast only,True,NEGATIVE,Contrast,but,1.1417556,-1.1417556
+671,two hours fly by -- opera 's a pleasure when you do n't have to endure intermissions -- and even a novice to the form comes away exhilarated . ,Negation only,False,POSITIVE,Negation,n't,0.3930155,0.3930155
+735,the experience of going to a film festival is a rewarding one ; the experiencing of sampling one through this movie is not . ,Negation only,True,NEGATIVE,Negation,not,-0.14625823,0.14625823
+749,a working class `` us vs. them '' opera that leaves no heartstring untugged and no liberal cause unplundered . ,Negation only,True,POSITIVE,Negation,no,0.36758208,0.36758208
+749,a working class `` us vs. them '' opera that leaves no heartstring untugged and no liberal cause unplundered . ,Negation only,True,POSITIVE,Negation,no,-0.16821055,-0.16821055
+760,"writer/director joe carnahan 's grimy crime drama is a manual of precinct cliches , but it moves fast enough to cover its clunky dialogue and lapses in logic . ",Contrast only,True,POSITIVE,Contrast,but,2.2313192,2.2313192
+765,not an objectionable or dull film ; it merely lacks everything except good intentions . ,Negation only,False,NEGATIVE,Negation,not,0.32341033,-0.32341033
+770,i do n't think i laughed out loud once . ,Negation only,True,NEGATIVE,Negation,n't,-0.76017773,0.76017773
+793,"... an otherwise intense , twist-and-turn thriller that certainly should n't hurt talented young gaghan 's resume . ",Negation only,False,POSITIVE,Negation,n't,1.2828327,1.2828327
+798,"though moonlight mile is replete with acclaimed actors and actresses and tackles a subject that 's potentially moving , the movie is too predictable and too self-conscious to reach a level of high drama . ",Contrast only,False,NEGATIVE,Contrast,though,0.0007881336,-0.0007881336
+871,"looking aristocratic , luminous yet careworn in jane hamilton 's exemplary costumes , rampling gives a performance that could not be improved upon . ' ",Both,True,POSITIVE,Negation,not,-0.14126503,-0.14126503
+871,"looking aristocratic , luminous yet careworn in jane hamilton 's exemplary costumes , rampling gives a performance that could not be improved upon . ' ",Both,True,POSITIVE,Contrast,yet,0.13565102,0.13565102
