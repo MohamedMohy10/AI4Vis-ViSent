@@ -1,5 +1,9 @@
 # Phase II — Inside DistilBERT: How Does It Process Negation and Contrast?
 
+**AI-Aided Pair:**
+ - Student A : Mohamed Mohyeldin Ibrahim (k12453151)
+ - Student B : Benjamin Kattnig (k11735642)
+
 ## Research question
 
 Phase I investigated the sentiment classifier as a black box. It found that sentences containing negation markers without contrast markers had a higher observed error rate than sentences containing neither marker. Phase II opens the model to investigate how token attributions, attention patterns, and hidden representations relate to these behaviors.
