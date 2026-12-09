@@ -1,0 +1,57 @@
+Layer,error_group,prediction_status,mean_purity,n
+0,Neither,Correct,0.5385714285714286,560
+0,Neither,Incorrect,0.44000000000000006,40
+0,Negation only,Correct,0.3850467289719626,107
+0,Negation only,Incorrect,0.4,18
+0,Contrast only,Correct,0.48965517241379314,87
+0,Contrast only,Incorrect,0.4769230769230769,13
+0,Both,Correct,0.53,40
+0,Both,Incorrect,0.4571428571428572,7
+1,Neither,Correct,0.5676785714285714,560
+1,Neither,Incorrect,0.51,40
+1,Negation only,Correct,0.5514018691588785,107
+1,Negation only,Incorrect,0.5666666666666667,18
+1,Contrast only,Correct,0.5218390804597701,87
+1,Contrast only,Incorrect,0.4307692307692308,13
+1,Both,Correct,0.5650000000000001,40
+1,Both,Incorrect,0.6,7
+2,Neither,Correct,0.6226785714285715,560
+2,Neither,Incorrect,0.4699999999999999,40
+2,Negation only,Correct,0.6018691588785047,107
+2,Negation only,Incorrect,0.5444444444444444,18
+2,Contrast only,Correct,0.5919540229885056,87
+2,Contrast only,Incorrect,0.42307692307692313,13
+2,Both,Correct,0.5025000000000001,40
+2,Both,Incorrect,0.5285714285714286,7
+3,Neither,Correct,0.6892857142857143,560
+3,Neither,Incorrect,0.5275000000000001,40
+3,Negation only,Correct,0.5887850467289719,107
+3,Negation only,Incorrect,0.4444444444444444,18
+3,Contrast only,Correct,0.6275862068965516,87
+3,Contrast only,Incorrect,0.4230769230769231,13
+3,Both,Correct,0.6275000000000001,40
+3,Both,Incorrect,0.5428571428571429,7
+4,Neither,Correct,0.737857142857143,560
+4,Neither,Incorrect,0.54,40
+4,Negation only,Correct,0.6168224299065419,107
+4,Negation only,Incorrect,0.42777777777777776,18
+4,Contrast only,Correct,0.6689655172413793,87
+4,Contrast only,Incorrect,0.4923076923076923,13
+4,Both,Correct,0.6124999999999999,40
+4,Both,Incorrect,0.4714285714285714,7
+5,Neither,Correct,0.9407142857142856,560
+5,Neither,Incorrect,0.325,40
+5,Negation only,Correct,0.8953271028037383,107
+5,Negation only,Incorrect,0.38333333333333336,18
+5,Contrast only,Correct,0.9045977011494252,87
+5,Contrast only,Incorrect,0.35384615384615387,13
+5,Both,Correct,0.915,40
+5,Both,Incorrect,0.24285714285714288,7
+6,Neither,Correct,0.9642857142857143,560
+6,Neither,Incorrect,0.21500000000000002,40
+6,Negation only,Correct,0.9252336448598131,107
+6,Negation only,Incorrect,0.26666666666666666,18
+6,Contrast only,Correct,0.928735632183908,87
+6,Contrast only,Incorrect,0.23076923076923078,13
+6,Both,Correct,0.945,40
+6,Both,Incorrect,0.21428571428571427,7
