@@ -3,7 +3,7 @@
     "students": [
         {
             "first_name": "Turgay",
-            "last_name": "Temurov",
+            "last_name": "Teymurov",
             "workload": 0.25
         },
         {
@@ -20,6 +20,6 @@
             "first_name": "Benjamin",
             "last_name": "Kattnig",
             "workload": 0.25
-        },
+        }
     ]
-} 
+}
