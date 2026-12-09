@@ -19,7 +19,7 @@
             "student_id": "k12453151",
             "first_name": "Mohamed",
             "last_name": "Ibrahim",
-            "email": "K12453151@students.jku.at",
+            "email": "k12453151@students.jku.at",
             "github_user": "MohamedMohy10"
         },
         {
@@ -28,6 +28,6 @@
             "last_name": "Kattnig",
             "email": "k11735642@students.jku.at",
             "github_user": "quazyray"
-        },
+        }
     ]
 }
